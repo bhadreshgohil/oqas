@@ -1,0 +1,181 @@
+{
+  "@@locale": "en",
+  "liveSystem": "LIVE SYSTEM",
+  "loginTagline": "Advanced synchronization for industrial workflows and server efficiency.",
+  "featureRouting": "Intelligent workflow routing",
+  "featureCycles": "Automated production cycles",
+  "featureUptime": "Real-time uptime monitoring",
+  "featureLatency": "Low-latency node response",
+  "secureLogin": "Secure Login",
+  "username": "Username",
+  "password": "Password",
+  "showPassword": "Show password",
+  "hidePassword": "Hide password",
+  "signIn": "Sign in",
+  "forgotPassword": "Forgot Password",
+  "usernameRequired": "Enter your username",
+  "passwordRequired": "Enter your password",
+  "forgotPasswordHelp": "Contact your system administrator to reset your password.",
+  "welcome": "Welcome,",
+  "navDashboard": "DASHBOARD",
+  "navAuditData": "AUDIT DATA",
+  "comingSoon": "Coming soon",
+  "accountMenu": "Account menu",
+  "useDarkTheme": "Dark theme",
+  "useLightTheme": "Light theme",
+  "language": "Language",
+  "signOut": "Sign out",
+  "auditStatus": "Audit Status",
+  "refresh": "Refresh",
+  "allAudits": "All Audits",
+  "filterTitle": "Multi-Criteria Search & Filter",
+  "hideFilters": "Hide Filters",
+  "showFilters": "Show Filters",
+  "clearFilters": "Clear Filters",
+  "searchAuditDate": "Search Audit Date",
+  "searchLine": "Search Line Name",
+  "searchCheckList": "Search Check List",
+  "searchStatus": "Search Status",
+  "allStatuses": "All statuses",
+  "dateHint": "dd-mm-yyyy",
+  "pickDate": "Pick a date",
+  "clearDate": "Clear date",
+  "serialNo": "Sr. No.",
+  "auditDate": "Audit Date",
+  "proName": "Pro Name",
+  "lineName": "Line Name",
+  "checkListName": "CheckList Name",
+  "shift": "Shift",
+  "status": "Status",
+  "frequency": "Frequency",
+  "actions": "Actions",
+  "statusPending": "Pending",
+  "statusInProgress": "In-Progress",
+  "statusCmWaiting": "CM Waiting",
+  "frequencyDay": "Day",
+  "frequencyWeek": "Week",
+  "frequencyMonth": "Month",
+  "sortBy": "Sort by",
+  "openInspection": "Open inspection",
+  "recordCount": "{count, plural, =1{1 record} other{{count} records}}",
+  "@recordCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "filteredCount": "{count} of {total} records",
+  "@filteredCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "backToTop": "Back to top",
+  "noAudits": "No audits found",
+  "noItems": "No inspection items found",
+  "noMatchesHelp": "Nothing matches these filters. Change or clear them to see more.",
+  "nothingYetHelp": "Records will appear here once they exist.",
+  "loadFailed": "This list could not be loaded",
+  "lineInspectionDetails": "Line Inspection Details",
+  "searchInspItem": "Search Insp. Item",
+  "searchSpec": "Search Spec",
+  "inspItem": "Insp. Item",
+  "inspMethod": "Insp. Method",
+  "spec": "Spec",
+  "lsl": "LSL",
+  "usl": "USL",
+  "tgt": "TGT",
+  "startInspection": "Start Inspection",
+  "invalidCredentials": "Incorrect username or password. Try again.",
+  "signInUnavailable": "Sign-in is not connected to a server yet.",
+  "dataUnavailable": "Audit data is not connected to a server yet.",
+  "unexpectedError": "Something went wrong. Try again.",
+  "pageNotFound": "Page not found",
+  "pageNotFoundHelp": "The page you opened does not exist in OQAS.",
+  "goHome": "Go to home page",
+  "goBack": "Back",
+  "ok": "OK",
+  "retry": "Try again",
+  "loading": "Loading",
+  "breadcrumbReports": "Reports",
+  "breadcrumbActualVsPlan": "View Actual vs Plan",
+  "home": "Home",
+  "checkpointTitle": "Product Inspection | Checkpoint Screen",
+  "positionOf": "{position} of {total}",
+  "@positionOf": {
+    "placeholders": {
+      "position": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "previousCheckpoint": "Previous checkpoint",
+  "nextCheckpoint": "Next checkpoint",
+  "onHold": "On Hold",
+  "abort": "Abort",
+  "goToHome": "Go To Home",
+  "product": "Product",
+  "line": "Line",
+  "checkpointNumber": "CHECKPOINT #{number}",
+  "@checkpointNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "mandatoryStep": "Mandatory Quality Step",
+  "visualReference": "VISUAL INSPECTION REFERENCE",
+  "imageOf": "Image {position} of {total}",
+  "@imageOf": {
+    "placeholders": {
+      "position": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "previousImage": "Previous image",
+  "nextImage": "Next image",
+  "noReferenceImage": "No reference image",
+  "evaluationEntry": "Evaluation Entry",
+  "liveEntry": "LIVE ENTRY",
+  "specifications": "Specifications",
+  "score": "Score",
+  "selectScore": "Select Score...",
+  "scoreRequired": "Select a score",
+  "attachDefectImage": "Attach Defect Image",
+  "chooseFile": "Choose file",
+  "takePhoto": "Take a photo",
+  "removeImage": "Remove image",
+  "noFileChosen": "No file chosen",
+  "imageNotSupported": "Choose a JPG, PNG or WEBP image.",
+  "imageFailed": "The image could not be opened. Check the camera and photo permissions.",
+  "remarks": "Remarks",
+  "remarksHint": "Explain the issue...",
+  "remarksHelp": "Required for NG",
+  "remarksRequired": "Explain the issue to mark this NG",
+  "decision": "Decision",
+  "decisionOk": "OK",
+  "decisionNg": "NG",
+  "decisionNa": "NA",
+  "abortTitle": "Abort this inspection?",
+  "abortHelp": "All answers recorded for this inspection will be deleted. This cannot be undone.",
+  "keepInspecting": "Keep inspecting",
+  "inspectionComplete": "Inspection complete",
+  "inspectionCompleteHelp": "Every checkpoint has a decision.",
+  "reviewAnswers": "Review answers",
+  "resumeInspection": "Resume Inspection",
+  "viewResults": "View Results"
+}
